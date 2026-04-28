@@ -199,6 +199,4 @@ This project is licensed under the MIT License.
 - **Build errors**: Run `npm install` to ensure all dependencies are installed
 - **Routing issues**: Check that all route paths match the component names
 
-## 📞 Support
 
-For issues or questions, please check the troubleshooting section or create an issue in the repository.
